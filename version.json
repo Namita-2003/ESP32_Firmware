@@ -1,6 +1,6 @@
 {
   "firmware": [
-    { "software": "v0.2", "hardware": ["v1.1"], "bin": "firmware/namita_hw1.1_sw0.2.bin" },
-    { "software": "v0.1", "hardware": ["v1.1"], "bin": "firmware/namita_hw1.1_sw0.1.bin" }
+    { "software": "v0.2", "hardware": ["v1.1"], "bin": "namita_hw1.1_sw0.2.bin" },
+    { "software": "v0.1", "hardware": ["v1.1"], "bin": "namita_hw1.1_sw0.1.bin" }
   ]
 }
