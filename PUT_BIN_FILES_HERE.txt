@@ -1,4 +1,0 @@
-Upload these to the TOP LEVEL of your GitHub repo (no folder), next to version.json:
-  namita_hw1.1_sw0.1.bin   (built from firmware_v1.ino, file ending .ino.bin, about 1 MB)
-  namita_hw1.1_sw0.2.bin   (built from firmware_v2.ino, file ending .ino.bin, about 1 MB)
-The firmware changed, so BOTH bins must be rebuilt from the files in this zip.
